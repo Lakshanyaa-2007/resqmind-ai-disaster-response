@@ -1,0 +1,6 @@
+{
+  "name": "ResQMind AI – Agentic Disaster Assessment & Emergency Response",
+  "description": "Integrated multi-agent disaster intelligence, computer vision object detection, georeferencing, road accessibility, citizen SOS, and emergency rescue coordination platform.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
